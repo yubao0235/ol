@@ -1,531 +1,529 @@
 {
   "summary": {
-    "111.14.186.11:5009": {
-      "alive_count": 2,
-      "max_mbps": 17.84,
-      "avg_mbps": 10.77
-    },
     "120.224.84.170:8085": {
       "alive_count": 2,
-      "max_mbps": 18.42,
-      "avg_mbps": 13.07
+      "max_mbps": 17.2,
+      "avg_mbps": 7.43
     },
     "120.209.208.163:5080": {
       "alive_count": 2,
-      "max_mbps": 11.89,
-      "avg_mbps": 8.61
+      "max_mbps": 10.41,
+      "avg_mbps": 7.69
     },
     "183.236.10.36:8083": {
       "alive_count": 2,
-      "max_mbps": 2.27,
-      "avg_mbps": 1.77
-    },
-    "122.114.131.154:4000": {
-      "alive_count": 2,
-      "max_mbps": 1.69,
-      "avg_mbps": 1.53
-    },
-    "116.228.170.214:888": {
-      "alive_count": 2,
-      "max_mbps": 0.58,
-      "avg_mbps": 0.39
+      "max_mbps": 3.88,
+      "avg_mbps": 3.16
     },
     "61.163.179.201:808": {
       "alive_count": 2,
-      "max_mbps": 14.08,
-      "avg_mbps": 11.18
+      "max_mbps": 15.14,
+      "avg_mbps": 11.16
+    },
+    "122.114.131.154:4000": {
+      "alive_count": 1,
+      "max_mbps": 3.13,
+      "avg_mbps": 2.87
     },
     "183.237.71.182:40000": {
-      "alive_count": 2,
-      "max_mbps": 15.67,
-      "avg_mbps": 10.75
+      "alive_count": 1,
+      "max_mbps": 0.29,
+      "avg_mbps": 0.27
     },
-    "221.14.142.118:8000": {
+    "116.228.170.214:888": {
       "alive_count": 2,
-      "max_mbps": 12.05,
-      "avg_mbps": 8.09
+      "max_mbps": 0.6,
+      "avg_mbps": 0.4
     },
-    "60.16.0.36:5757": {
+    "111.14.186.11:5009": {
       "alive_count": 2,
-      "max_mbps": 14.34,
-      "avg_mbps": 10.86
-    },
-    "221.14.142.118:9003": {
-      "alive_count": 2,
-      "max_mbps": 11.36,
-      "avg_mbps": 6.88
+      "max_mbps": 11.89,
+      "avg_mbps": 6.86
     },
     "113.200.114.168:20000": {
       "alive_count": 2,
-      "max_mbps": 8.09,
-      "avg_mbps": 5.2
+      "max_mbps": 8.51,
+      "avg_mbps": 5.77
     },
-    "39.105.190.112:8009": {
+    "60.16.0.36:5757": {
       "alive_count": 2,
-      "max_mbps": 4.49,
-      "avg_mbps": 2.18
-    },
-    "61.138.82.196:808": {
-      "alive_count": 2,
-      "max_mbps": 12.41,
-      "avg_mbps": 9.18
-    },
-    "106.46.169.202:9000": {
-      "alive_count": 2,
-      "max_mbps": 15.03,
-      "avg_mbps": 9.94
-    },
-    "183.129.255.66:8480": {
-      "alive_count": 2,
-      "max_mbps": 1.99,
-      "avg_mbps": 1.52
-    },
-    "106.44.226.206:88": {
-      "alive_count": 2,
-      "max_mbps": 13.76,
-      "avg_mbps": 8.81
+      "max_mbps": 13.17,
+      "avg_mbps": 10.77
     },
     "61.182.89.14:808": {
       "alive_count": 2,
-      "max_mbps": 14.25,
-      "avg_mbps": 10.28
+      "max_mbps": 14.1,
+      "avg_mbps": 9.82
     },
-    "219.139.124.61:8089": {
+    "221.14.142.118:9003": {
       "alive_count": 2,
-      "max_mbps": 13.13,
-      "avg_mbps": 7.22
+      "max_mbps": 2.72,
+      "avg_mbps": 2.34
     },
-    "182.150.31.44:808": {
-      "alive_count": 1,
-      "max_mbps": 4.1,
-      "avg_mbps": 3.74
+    "221.14.142.118:8000": {
+      "alive_count": 2,
+      "max_mbps": 2.36,
+      "avg_mbps": 1.77
+    },
+    "61.138.82.196:808": {
+      "alive_count": 2,
+      "max_mbps": 5.37,
+      "avg_mbps": 3.67
+    },
+    "106.46.169.202:9000": {
+      "alive_count": 2,
+      "max_mbps": 11.2,
+      "avg_mbps": 5.62
+    },
+    "183.129.255.66:8480": {
+      "alive_count": 2,
+      "max_mbps": 1.13,
+      "avg_mbps": 0.86
+    },
+    "106.44.226.206:88": {
+      "alive_count": 2,
+      "max_mbps": 12.88,
+      "avg_mbps": 8.41
     },
     "27.129.145.110:4433": {
       "alive_count": 2,
-      "max_mbps": 0.54,
-      "avg_mbps": 0.38
+      "max_mbps": 10.54,
+      "avg_mbps": 3.65
+    },
+    "122.114.131.154:4001": {
+      "alive_count": 1,
+      "max_mbps": 0.37,
+      "avg_mbps": 0.34
+    },
+    "39.105.190.112:8009": {
+      "alive_count": 2,
+      "max_mbps": 3.51,
+      "avg_mbps": 2.0
+    },
+    "219.139.124.61:8089": {
+      "alive_count": 2,
+      "max_mbps": 11.92,
+      "avg_mbps": 7.79
+    },
+    "182.150.31.44:808": {
+      "alive_count": 1,
+      "max_mbps": 4.09,
+      "avg_mbps": 3.73
     },
     "218.19.109.123:808": {
       "alive_count": 2,
-      "max_mbps": 16.27,
-      "avg_mbps": 9.43
+      "max_mbps": 16.16,
+      "avg_mbps": 11.1
     },
     "222.142.185.57:8888": {
       "alive_count": 2,
-      "max_mbps": 16.22,
-      "avg_mbps": 12.73
+      "max_mbps": 15.33,
+      "avg_mbps": 11.43
     },
     "222.142.185.225:8888": {
       "alive_count": 2,
-      "max_mbps": 16.44,
-      "avg_mbps": 12.05
-    },
-    "144.0.23.165:8085": {
-      "alive_count": 2,
-      "max_mbps": 14.91,
-      "avg_mbps": 10.92
+      "max_mbps": 15.7,
+      "avg_mbps": 11.5
     },
     "119.39.198.48:808": {
       "alive_count": 2,
-      "max_mbps": 8.48,
-      "avg_mbps": 4.72
+      "max_mbps": 7.42,
+      "avg_mbps": 5.24
     },
     "119.39.198.18:808": {
       "alive_count": 2,
-      "max_mbps": 7.34,
-      "avg_mbps": 4.78
+      "max_mbps": 8.32,
+      "avg_mbps": 5.61
+    },
+    "144.0.23.165:8085": {
+      "alive_count": 2,
+      "max_mbps": 14.57,
+      "avg_mbps": 10.62
     },
     "58.255.200.238:808": {
       "alive_count": 2,
-      "max_mbps": 15.13,
-      "avg_mbps": 10.47
+      "max_mbps": 13.15,
+      "avg_mbps": 9.52
     }
   },
   "details": [
     {
-      "name": "山东体育",
-      "ip_port": "111.14.186.11:5009",
-      "avg_mbps": 9.29,
-      "max_mbps": 11.96,
+      "name": "3",
+      "ip_port": "120.224.84.170:8085",
+      "avg_mbps": 2.73,
+      "max_mbps": 4.91,
       "stability": 0
     },
     {
-      "name": "梨园",
-      "ip_port": "111.14.186.11:5009",
-      "avg_mbps": 12.26,
-      "max_mbps": 17.84,
-      "stability": 0.25
+      "name": "20",
+      "ip_port": "120.224.84.170:8085",
+      "avg_mbps": 12.13,
+      "max_mbps": 17.2,
+      "stability": 0.42
     },
     {
-      "name": "1",
-      "ip_port": "120.224.84.170:8085",
-      "avg_mbps": 14.36,
-      "max_mbps": 18.42,
-      "stability": 0
-    },
-    {
-      "name": "22",
-      "ip_port": "120.224.84.170:8085",
-      "avg_mbps": 11.78,
-      "max_mbps": 17.12,
+      "name": "Q亳州农村",
+      "ip_port": "120.209.208.163:5080",
+      "avg_mbps": 7.42,
+      "max_mbps": 10.41,
       "stability": 0
     },
     {
       "name": "Q亳州新闻",
       "ip_port": "120.209.208.163:5080",
-      "avg_mbps": 8.2,
-      "max_mbps": 10.19,
-      "stability": 0.94
+      "avg_mbps": 7.95,
+      "max_mbps": 9.77,
+      "stability": 0.96
     },
     {
-      "name": "Q亳州农村",
-      "ip_port": "120.209.208.163:5080",
-      "avg_mbps": 9.03,
-      "max_mbps": 11.89,
-      "stability": 0.65
-    },
-    {
-      "name": "江苏卫视",
+      "name": "新疆卫视",
       "ip_port": "183.236.10.36:8083",
-      "avg_mbps": 1.75,
-      "max_mbps": 1.91,
-      "stability": 1
-    },
-    {
-      "name": "CCTV9纪录",
-      "ip_port": "183.236.10.36:8083",
-      "avg_mbps": 1.8,
-      "max_mbps": 2.27,
-      "stability": 0.79
-    },
-    {
-      "name": "CCTV10",
-      "ip_port": "122.114.131.154:4000",
-      "avg_mbps": 1.55,
-      "max_mbps": 1.69,
-      "stability": 1
-    },
-    {
-      "name": "CCTV5体育",
-      "ip_port": "122.114.131.154:4000",
-      "avg_mbps": 1.51,
-      "max_mbps": 1.65,
-      "stability": 1
-    },
-    {
-      "name": "宁夏卫视",
-      "ip_port": "116.228.170.214:888",
-      "avg_mbps": 0.54,
-      "max_mbps": 0.58,
-      "stability": 1
-    },
-    {
-      "name": "动漫秀场",
-      "ip_port": "116.228.170.214:888",
-      "avg_mbps": 0.24,
-      "max_mbps": 0.27,
-      "stability": 1
-    },
-    {
-      "name": "CCTV6",
-      "ip_port": "61.163.179.201:808",
-      "avg_mbps": 11.03,
-      "max_mbps": 14.03,
-      "stability": 0.59
-    },
-    {
-      "name": "民生频道",
-      "ip_port": "61.163.179.201:808",
-      "avg_mbps": 11.32,
-      "max_mbps": 14.08,
-      "stability": 0.77
-    },
-    {
-      "name": "CCTV11戏曲",
-      "ip_port": "183.237.71.182:40000",
-      "avg_mbps": 10.21,
-      "max_mbps": 14.94,
-      "stability": 0.04
-    },
-    {
-      "name": "CCTV6电影",
-      "ip_port": "183.237.71.182:40000",
-      "avg_mbps": 11.29,
-      "max_mbps": 15.67,
-      "stability": 0.46
-    },
-    {
-      "name": "CCTV9纪录",
-      "ip_port": "221.14.142.118:8000",
-      "avg_mbps": 8.07,
-      "max_mbps": 11.05,
-      "stability": 0.3
-    },
-    {
-      "name": "CCTV15音乐",
-      "ip_port": "221.14.142.118:8000",
-      "avg_mbps": 8.12,
-      "max_mbps": 12.05,
+      "avg_mbps": 2.92,
+      "max_mbps": 3.88,
       "stability": 0.39
     },
     {
-      "name": "全纪实",
-      "ip_port": "60.16.0.36:5757",
-      "avg_mbps": 10.78,
-      "max_mbps": 13.72,
-      "stability": 0
-    },
-    {
-      "name": "天津卫视",
-      "ip_port": "60.16.0.36:5757",
-      "avg_mbps": 10.94,
-      "max_mbps": 14.34,
-      "stability": 0.55
-    },
-    {
-      "name": "CCTV12",
-      "ip_port": "221.14.142.118:9003",
-      "avg_mbps": 7.15,
-      "max_mbps": 11.36,
-      "stability": 0
-    },
-    {
-      "name": "CCTV1综合",
-      "ip_port": "221.14.142.118:9003",
-      "avg_mbps": 6.61,
-      "max_mbps": 10.69,
-      "stability": 0.26
-    },
-    {
-      "name": "CCTV8电视剧",
-      "ip_port": "113.200.114.168:20000",
-      "avg_mbps": 4.93,
-      "max_mbps": 7.48,
-      "stability": 0
-    },
-    {
-      "name": "CCTV4中文国际",
-      "ip_port": "113.200.114.168:20000",
-      "avg_mbps": 5.47,
-      "max_mbps": 8.09,
-      "stability": 0
+      "name": "CCTV3综艺",
+      "ip_port": "183.236.10.36:8083",
+      "avg_mbps": 3.4,
+      "max_mbps": 3.71,
+      "stability": 1
     },
     {
       "name": "CCTV8",
-      "ip_port": "39.105.190.112:8009",
-      "avg_mbps": 1.36,
-      "max_mbps": 1.57,
-      "stability": 0.48
+      "ip_port": "61.163.179.201:808",
+      "avg_mbps": 10.42,
+      "max_mbps": 13.74,
+      "stability": 0.46
     },
     {
-      "name": "江西卫视",
-      "ip_port": "39.105.190.112:8009",
-      "avg_mbps": 3.0,
-      "max_mbps": 4.49,
+      "name": "电视剧频道",
+      "ip_port": "61.163.179.201:808",
+      "avg_mbps": 11.89,
+      "max_mbps": 15.14,
       "stability": 0
     },
     {
-      "name": "江苏卫视",
-      "ip_port": "61.138.82.196:808",
-      "avg_mbps": 9.42,
-      "max_mbps": 12.41,
-      "stability": 0
-    },
-    {
-      "name": "CCTV6",
-      "ip_port": "61.138.82.196:808",
-      "avg_mbps": 8.95,
-      "max_mbps": 11.98,
-      "stability": 0
-    },
-    {
-      "name": "天津卫视",
-      "ip_port": "106.46.169.202:9000",
-      "avg_mbps": 9.38,
-      "max_mbps": 14.88,
-      "stability": 0
-    },
-    {
-      "name": "CCTV5体育",
-      "ip_port": "106.46.169.202:9000",
-      "avg_mbps": 10.49,
-      "max_mbps": 15.03,
-      "stability": 0.25
-    },
-    {
-      "name": "辽宁卫视",
-      "ip_port": "183.129.255.66:8480",
-      "avg_mbps": 1.2,
-      "max_mbps": 1.32,
+      "name": "CCTV7",
+      "ip_port": "122.114.131.154:4000",
+      "avg_mbps": 2.87,
+      "max_mbps": 3.13,
       "stability": 1
     },
     {
-      "name": "CCTV3综艺",
-      "ip_port": "183.129.255.66:8480",
-      "avg_mbps": 1.83,
-      "max_mbps": 1.99,
+      "name": "甘肃卫视",
+      "ip_port": "183.237.71.182:40000",
+      "avg_mbps": 0.27,
+      "max_mbps": 0.29,
       "stability": 1
     },
     {
-      "name": "湖北卫视",
-      "ip_port": "106.44.226.206:88",
-      "avg_mbps": 8.95,
-      "max_mbps": 13.65,
-      "stability": 0.2
-    },
-    {
-      "name": "河北卫视",
-      "ip_port": "106.44.226.206:88",
-      "avg_mbps": 8.67,
-      "max_mbps": 13.76,
-      "stability": 0
-    },
-    {
-      "name": "重庆卫视",
-      "ip_port": "61.182.89.14:808",
-      "avg_mbps": 9.93,
-      "max_mbps": 13.32,
-      "stability": 0
-    },
-    {
-      "name": "吉林卫视",
-      "ip_port": "61.182.89.14:808",
-      "avg_mbps": 10.63,
-      "max_mbps": 14.25,
-      "stability": 0.24
-    },
-    {
-      "name": "海南卫视",
-      "ip_port": "219.139.124.61:8089",
-      "avg_mbps": 6.25,
-      "max_mbps": 13.13,
-      "stability": 0
-    },
-    {
-      "name": "深圳卫视",
-      "ip_port": "219.139.124.61:8089",
-      "avg_mbps": 8.19,
-      "max_mbps": 12.5,
-      "stability": 0
-    },
-    {
-      "name": "CCTV4中文国际",
-      "ip_port": "182.150.31.44:808",
-      "avg_mbps": 3.74,
-      "max_mbps": 4.1,
-      "stability": 1
-    },
-    {
-      "name": "北京卫视",
-      "ip_port": "27.129.145.110:4433",
-      "avg_mbps": 0.5,
-      "max_mbps": 0.54,
+      "name": "CCTV15音乐",
+      "ip_port": "116.228.170.214:888",
+      "avg_mbps": 0.55,
+      "max_mbps": 0.6,
       "stability": 1
     },
     {
       "name": "安徽卫视",
-      "ip_port": "27.129.145.110:4433",
+      "ip_port": "116.228.170.214:888",
       "avg_mbps": 0.25,
-      "max_mbps": 0.27,
+      "max_mbps": 0.28,
       "stability": 1
     },
     {
-      "name": "CCTV2",
-      "ip_port": "218.19.109.123:808",
-      "avg_mbps": 10.74,
-      "max_mbps": 16.27,
-      "stability": 0.23
+      "name": "湖南卫视",
+      "ip_port": "111.14.186.11:5009",
+      "avg_mbps": 6.46,
+      "max_mbps": 9.05,
+      "stability": 0.29
     },
     {
-      "name": "CCTV1综合",
-      "ip_port": "218.19.109.123:808",
-      "avg_mbps": 8.11,
-      "max_mbps": 11.09,
+      "name": "东南卫视",
+      "ip_port": "111.14.186.11:5009",
+      "avg_mbps": 7.25,
+      "max_mbps": 11.89,
+      "stability": 0.05
+    },
+    {
+      "name": "辽宁卫视",
+      "ip_port": "113.200.114.168:20000",
+      "avg_mbps": 5.67,
+      "max_mbps": 8.51,
+      "stability": 0
+    },
+    {
+      "name": "河北卫视",
+      "ip_port": "113.200.114.168:20000",
+      "avg_mbps": 5.87,
+      "max_mbps": 8.35,
       "stability": 0
     },
     {
       "name": "山东卫视",
-      "ip_port": "222.142.185.57:8888",
-      "avg_mbps": 13.53,
-      "max_mbps": 16.22,
-      "stability": 0.92
+      "ip_port": "60.16.0.36:5757",
+      "avg_mbps": 10.84,
+      "max_mbps": 13.17,
+      "stability": 0.83
     },
     {
-      "name": "浙江卫视",
-      "ip_port": "222.142.185.57:8888",
-      "avg_mbps": 11.93,
-      "max_mbps": 15.17,
-      "stability": 0.66
+      "name": "全纪实",
+      "ip_port": "60.16.0.36:5757",
+      "avg_mbps": 10.69,
+      "max_mbps": 13.0,
+      "stability": 0.81
     },
     {
-      "name": "河南卫视",
+      "name": "CCTV5",
+      "ip_port": "61.182.89.14:808",
+      "avg_mbps": 9.84,
+      "max_mbps": 14.1,
+      "stability": 0
+    },
+    {
+      "name": "CCTV6电影",
+      "ip_port": "61.182.89.14:808",
+      "avg_mbps": 9.81,
+      "max_mbps": 13.84,
+      "stability": 0.01
+    },
+    {
+      "name": "CCTV6",
+      "ip_port": "221.14.142.118:9003",
+      "avg_mbps": 2.19,
+      "max_mbps": 2.38,
+      "stability": 1
+    },
+    {
+      "name": "CCTV11戏曲",
+      "ip_port": "221.14.142.118:9003",
+      "avg_mbps": 2.49,
+      "max_mbps": 2.72,
+      "stability": 1
+    },
+    {
+      "name": "安徽卫视",
+      "ip_port": "221.14.142.118:8000",
+      "avg_mbps": 2.16,
+      "max_mbps": 2.36,
+      "stability": 1
+    },
+    {
+      "name": "电视剧频道",
+      "ip_port": "221.14.142.118:8000",
+      "avg_mbps": 1.37,
+      "max_mbps": 1.49,
+      "stability": 1
+    },
+    {
+      "name": "陕西卫视",
+      "ip_port": "61.138.82.196:808",
+      "avg_mbps": 3.63,
+      "max_mbps": 5.3,
+      "stability": 0.11
+    },
+    {
+      "name": "新疆卫视",
+      "ip_port": "61.138.82.196:808",
+      "avg_mbps": 3.7,
+      "max_mbps": 5.37,
+      "stability": 0.25
+    },
+    {
+      "name": "CCTV8",
+      "ip_port": "106.46.169.202:9000",
+      "avg_mbps": 6.47,
+      "max_mbps": 11.08,
+      "stability": 0
+    },
+    {
+      "name": "海南卫视",
+      "ip_port": "106.46.169.202:9000",
+      "avg_mbps": 4.77,
+      "max_mbps": 11.2,
+      "stability": 0
+    },
+    {
+      "name": "CCTV14少儿",
+      "ip_port": "183.129.255.66:8480",
+      "avg_mbps": 0.69,
+      "max_mbps": 0.75,
+      "stability": 1
+    },
+    {
+      "name": "浙江经视",
+      "ip_port": "183.129.255.66:8480",
+      "avg_mbps": 1.04,
+      "max_mbps": 1.13,
+      "stability": 1
+    },
+    {
+      "name": "CCTV14",
+      "ip_port": "106.44.226.206:88",
+      "avg_mbps": 8.77,
+      "max_mbps": 12.88,
+      "stability": 0
+    },
+    {
+      "name": "山东卫视",
+      "ip_port": "106.44.226.206:88",
+      "avg_mbps": 8.06,
+      "max_mbps": 12.01,
+      "stability": 0
+    },
+    {
+      "name": "北京卫视",
+      "ip_port": "27.129.145.110:4433",
+      "avg_mbps": 3.71,
+      "max_mbps": 10.54,
+      "stability": 0
+    },
+    {
+      "name": "CCTV7国防军事",
+      "ip_port": "27.129.145.110:4433",
+      "avg_mbps": 3.58,
+      "max_mbps": 6.78,
+      "stability": 0
+    },
+    {
+      "name": "CCTV8",
+      "ip_port": "122.114.131.154:4001",
+      "avg_mbps": 0.34,
+      "max_mbps": 0.37,
+      "stability": 1
+    },
+    {
+      "name": "CCTV2财经",
+      "ip_port": "39.105.190.112:8009",
+      "avg_mbps": 1.48,
+      "max_mbps": 1.75,
+      "stability": 0.38
+    },
+    {
+      "name": "涡阳4",
+      "ip_port": "39.105.190.112:8009",
+      "avg_mbps": 2.53,
+      "max_mbps": 3.51,
+      "stability": 0
+    },
+    {
+      "name": "CCTV2",
+      "ip_port": "219.139.124.61:8089",
+      "avg_mbps": 7.67,
+      "max_mbps": 9.94,
+      "stability": 0
+    },
+    {
+      "name": "CCTV7国防军事",
+      "ip_port": "219.139.124.61:8089",
+      "avg_mbps": 7.9,
+      "max_mbps": 11.92,
+      "stability": 0
+    },
+    {
+      "name": "CCTV12社会与法",
+      "ip_port": "182.150.31.44:808",
+      "avg_mbps": 3.73,
+      "max_mbps": 4.09,
+      "stability": 1
+    },
+    {
+      "name": "山东卫视",
+      "ip_port": "218.19.109.123:808",
+      "avg_mbps": 11.55,
+      "max_mbps": 16.16,
+      "stability": 0.64
+    },
+    {
+      "name": "CCTV5+体育赛事",
+      "ip_port": "218.19.109.123:808",
+      "avg_mbps": 10.64,
+      "max_mbps": 16.13,
+      "stability": 0
+    },
+    {
+      "name": "河南电视剧",
+      "ip_port": "222.142.185.57:8888",
+      "avg_mbps": 11.42,
+      "max_mbps": 15.33,
+      "stability": 0.61
+    },
+    {
+      "name": "CCTV10",
+      "ip_port": "222.142.185.57:8888",
+      "avg_mbps": 11.44,
+      "max_mbps": 14.87,
+      "stability": 0.5
+    },
+    {
+      "name": "CCTV1",
       "ip_port": "222.142.185.225:8888",
-      "avg_mbps": 11.65,
-      "max_mbps": 16.44,
-      "stability": 0.3
+      "avg_mbps": 12.4,
+      "max_mbps": 15.7,
+      "stability": 0.76
     },
     {
       "name": "河南都市",
       "ip_port": "222.142.185.225:8888",
-      "avg_mbps": 12.46,
-      "max_mbps": 16.21,
-      "stability": 0
+      "avg_mbps": 10.61,
+      "max_mbps": 15.1,
+      "stability": 0.11
     },
     {
-      "name": "1",
-      "ip_port": "144.0.23.165:8085",
-      "avg_mbps": 10.1,
-      "max_mbps": 14.46,
-      "stability": 0
-    },
-    {
-      "name": "10",
-      "ip_port": "144.0.23.165:8085",
-      "avg_mbps": 11.74,
-      "max_mbps": 14.91,
-      "stability": 0.59
-    },
-    {
-      "name": "安徽卫视",
+      "name": "江苏卫视",
       "ip_port": "119.39.198.48:808",
-      "avg_mbps": 3.99,
-      "max_mbps": 5.9,
+      "avg_mbps": 5.25,
+      "max_mbps": 7.42,
+      "stability": 0.0
+    },
+    {
+      "name": "江苏卫视",
+      "ip_port": "119.39.198.48:808",
+      "avg_mbps": 5.23,
+      "max_mbps": 7.39,
       "stability": 0
     },
     {
-      "name": "辽宁卫视",
-      "ip_port": "119.39.198.48:808",
+      "name": "电视剧台",
+      "ip_port": "119.39.198.18:808",
       "avg_mbps": 5.45,
-      "max_mbps": 8.48,
+      "max_mbps": 8.09,
+      "stability": 0.54
+    },
+    {
+      "name": "湖北卫视",
+      "ip_port": "119.39.198.18:808",
+      "avg_mbps": 5.76,
+      "max_mbps": 8.32,
+      "stability": 0
+    },
+    {
+      "name": "13",
+      "ip_port": "144.0.23.165:8085",
+      "avg_mbps": 11.37,
+      "max_mbps": 14.57,
+      "stability": 0.51
+    },
+    {
+      "name": "15",
+      "ip_port": "144.0.23.165:8085",
+      "avg_mbps": 9.87,
+      "max_mbps": 13.38,
+      "stability": 0.01
+    },
+    {
+      "name": "北京卫视",
+      "ip_port": "58.255.200.238:808",
+      "avg_mbps": 9.46,
+      "max_mbps": 12.86,
       "stability": 0
     },
     {
       "name": "CCTV3综艺",
-      "ip_port": "119.39.198.18:808",
-      "avg_mbps": 4.63,
-      "max_mbps": 6.58,
-      "stability": 0.28
-    },
-    {
-      "name": "CCTV6电影",
-      "ip_port": "119.39.198.18:808",
-      "avg_mbps": 4.92,
-      "max_mbps": 7.34,
-      "stability": 0.42
-    },
-    {
-      "name": "CCTV16奥林匹克",
       "ip_port": "58.255.200.238:808",
-      "avg_mbps": 10.26,
-      "max_mbps": 13.54,
-      "stability": 0.54
-    },
-    {
-      "name": "河北卫视",
-      "ip_port": "58.255.200.238:808",
-      "avg_mbps": 10.69,
-      "max_mbps": 15.13,
-      "stability": 0.21
+      "avg_mbps": 9.57,
+      "max_mbps": 13.15,
+      "stability": 0
     }
   ]
 }
